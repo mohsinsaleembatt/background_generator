@@ -1,8 +1,14 @@
 /** @type {import('next').NextConfig} */
+const isGitHubPages = process.env.GITHUB_PAGES === "true";
+
 const nextConfig = {
-  /* config options here */
-  cacheComponents: true,
-  partialPrefetching: true,
+  ...(isGitHubPages && {
+    output: "export",
+    trailingSlash: true,
+    basePath: "/background_generator",
+  }),
+  cacheComponents: !isGitHubPages,
+  partialPrefetching: !isGitHubPages,
   turbopack: {
     rules: {
       "*.css": {

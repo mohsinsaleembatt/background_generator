@@ -4,8 +4,6 @@ Generate CSS linear gradients with a live preview. Pick two colors (or randomize
 
 The main app lives in [`web/`](web/) — a **Next.js** (App Router) project with **React**, **JavaScript**, and **Tailwind CSS**.
 
-The root `index.html`, `bg.css`, and `bg.js` files are the older static version and are kept for reference.
-
 ## Features
 
 - Two color pickers with live hex display
@@ -35,12 +33,19 @@ npm run start   # run production server
 npm run lint    # ESLint
 ```
 
+## GitHub Pages
+
+The site deploys from the `main` branch using GitHub Actions:
+
+- App: <https://mohsinsaleembatt.github.io/background_generator/>
+- Docs: <https://mohsinsaleembatt.github.io/background_generator/docs/>
+
+To enable deployment, set **Settings → Pages → Build and deployment → Source** to **GitHub Actions**. Each push to `main` builds the static site and deploys it.
+
 ## Project structure
 
 ```text
 background_generator/
-  index.html                 # legacy static page
-  bg.css / bg.js             # legacy styles / script
   web/                       # Next.js app
     app/
       layout.js
