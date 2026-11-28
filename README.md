@@ -1,6 +1,6 @@
 # Background Generator
 
-Generate CSS linear gradients with a live preview. Pick two colors (or randomize them), then copy the CSS or Tailwind class.
+Create CSS linear gradients visually, preview changes instantly, and copy ready-to-use CSS or Tailwind classes.
 
 The main app lives in [`web/`](web/) — a **Next.js** (App Router) project with **React**, **JavaScript**, and **Tailwind CSS**.
 
